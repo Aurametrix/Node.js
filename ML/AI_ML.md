@@ -88,6 +88,7 @@
 * [Krag](https://github.com/SaurabhJain708/krag) - Serverless RAG Agent
 * [vault operator](https://github.com/pssah4/vault-operator) - An autonomous AI agent inside your Obsidian vault.
 * [Music Video Arena]( github.com/hershalb/music-video-arena)
+* [Self-hosted Claude Artifacts](https://github.com/plannotator/artifact-server)
 
 
 
