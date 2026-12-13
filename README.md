@@ -338,6 +338,7 @@
 + [Word Cloud](https://github.com/claushellsing/JsCloud)
 + [Linkedin Feed Blocker](https://github.com/andrewpollack/linkedin-feed-blocker)
 + [older Simple feed](https://github.com/mihailthebuilder/simplyfeed)
++ [pwb: Peer-to-Peer internet](https://github.com/plainprince/pwb) - A serverless web with native decentralized search and optional identifiability
 
 + [RAID](https://github.com/rodrigo-brito/refactoring-aware-diff) - Refactoring-aware and Intelligent Diffs
 + [Convert your excel sheet into Node.js app](https://recast.amplication.com/); [code](https://github.com/amplication/amplication)
