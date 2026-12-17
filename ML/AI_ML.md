@@ -49,6 +49,7 @@
 + [Locally Running Perplexity Clone](https://github.com/nilsherzig/LLocalSearch)
 + [Gen AI scripting](https://microsoft.github.io/genaiscript/)
 + [Open Source AI Video Editor](https://github.com/fal-ai-community/video-starter-kit)
++ [Opensky](https://github.com/saadkamal/opensky) - open source alternative to Skydive
 
 
 
