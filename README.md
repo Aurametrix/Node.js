@@ -78,6 +78,8 @@
 
 [bolt-ts](https://github.com/bvanjoi/bolt-ts) - Typescript compiler implemented in Rust
 
+[Typescript content mapper API](https://colinhacks.com/essays/typescript-content-mappers)
+
 [LaMiNaR](https://github.com/lmnr-ai/lmnr) - wrutten in ts and Rust - finds errors in agent traces
 
 
