@@ -286,6 +286,7 @@
 + tome[](https://github.com/boutell/tome/blob/main/README.md) - command-line text editor
 + [another JS parser generator](https://github.com/gosukiwi/Pasukon) - [front page](https://pasukon.rocks/)
 + [1K JS demos](https://js1024.fun/results/2020)
++ [claymation](https://github.com/fournarin/claymation) - a claykit for your AI agent
 + [handwritten.js](https://github.com/alias-rahil/handwritten.js#README.md)
 + [Jiccupfx.js](https://hiccupfx.telnet.asia/)- makes the website shake
 + [Cample.js](https://github.com/Camplejs/Cample.js) - web framework for creating site UI
